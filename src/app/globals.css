@@ -417,7 +417,9 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
 
 @media (min-width: 900px) {
   main.auth-page.auth-split-page { grid-template-columns: 44% 56% !important; background: #f4f7f6; }
-  main.auth-page.auth-split-page .auth-brand-panel { padding: 48px clamp(36px, 5vw, 86px) !important; background: #d7eceb; }
+  main.auth-page.auth-split-page .auth-brand-panel { justify-content: flex-start; padding: 48px 56px !important; background: #d7eceb; }
+  main.auth-page.auth-split-page .auth-brand-content { margin-top: clamp(104px, 16vh, 156px); }
+  main.auth-page.auth-split-page .auth-form-shell { align-self: flex-start; margin-top: clamp(48px, 8vh, 72px); }
   main.auth-page.auth-split-page .auth-brand-panel::before { border-color: rgba(0, 94, 85, .13); box-shadow: 0 0 0 42px rgba(0,94,85,.045), 0 0 0 84px rgba(0,94,85,.025); }
   main.auth-page.auth-split-page .auth-brand-panel .brand { display: none; }
   main.auth-page.auth-split-page .auth-brand-rule { display: none; }
