@@ -524,6 +524,26 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
     margin-bottom: 14px !important;
   }
 }
+
+/* Desktop application audit: compact admin workflow and explicit logout action. */
+.sidebar-logout { display: flex; align-items: center; gap: 11px; width: 100%; margin-top: auto; padding: 11px 12px; border: 0; border-radius: 8px; color: var(--caudal-error); background: transparent; text-align: left; font-size: 13px; }
+.sidebar-logout:hover { background: var(--caudal-error-soft); }
+.admin-nav-item { margin-top: 8px; border-top: 1px solid var(--caudal-line) !important; padding-top: 14px !important; }
+.admin-card { min-width: 0; }
+
+@media (min-width: 900px) {
+  .admin-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+  .admin-card { padding: 20px; gap: 12px; }
+  .admin-card label { gap: 6px; font-size: 12px; }
+  .admin-card input, .admin-card select { height: 42px; }
+  .admin-card .button { min-height: 42px; }
+  .admin-user-list { background: white; border: 1px solid var(--caudal-line); border-radius: 12px; }
+  .empty-state { min-height: 180px; padding: 24px 18px; }
+}
+
+@media (max-width: 899px) {
+  .sidebar-logout { color: var(--caudal-error); }
+}
 /* Highest-priority split auth sizing */
 @media (min-width: 900px) {
   main.auth-page.auth-split-page {
