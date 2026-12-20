@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Caudal · Finanzas personales",
+  title: "Mi Balance · Finanzas personales",
   description: "Tu dinero, más claro.",
 };
 

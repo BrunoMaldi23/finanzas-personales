@@ -22,7 +22,7 @@ export const auth = betterAuth({
       if (!smtpUser || !smtpPass || !smtpFrom) throw new Error("SMTP_NOT_CONFIGURED");
       const transporter = nodemailer.createTransport({ service: "gmail", auth: { user: smtpUser, pass: smtpPass } });
       const safeUrl = url.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      await transporter.sendMail({ from: smtpFrom, to: user.email, subject: "Restablece tu contraseña de Caudal", text: `Restablece tu contraseña desde este enlace: ${url}\n\nSi no solicitaste este cambio, ignora este correo.`, html: `<p>Solicitaste restablecer tu contraseña de Caudal.</p><p><a href="${safeUrl}">Crear una nueva contraseña</a></p><p>Si no solicitaste este cambio, ignora este correo.</p>` });
+      await transporter.sendMail({ from: smtpFrom, to: user.email, subject: "Restablece tu contraseña de Mi Balance", text: `Restablece tu contraseña desde este enlace: ${url}\n\nSi no solicitaste este cambio, ignora este correo.`, html: `<p>Solicitaste restablecer tu contraseña de Mi Balance.</p><p><a href="${safeUrl}">Crear una nueva contraseña</a></p><p>Si no solicitaste este cambio, ignora este correo.</p>` });
     },
   },
   emailVerification: { sendVerificationEmail: async () => undefined },
