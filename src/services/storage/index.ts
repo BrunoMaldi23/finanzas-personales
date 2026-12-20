@@ -1,0 +1,3 @@
+export interface StorageService { createUploadUrl(key: string, mimeType: string): Promise<string>; createReadUrl(key: string): Promise<string>; deleteObject(key: string): Promise<void>; }
+class UnconfiguredStorage implements StorageService { private fail(): never { throw new Error("STORAGE_NOT_CONFIGURED: configura una implementación de almacenamiento antes de usar adjuntos."); } createUploadUrl() { return Promise.reject(this.fail()); } createReadUrl() { return Promise.reject(this.fail()); } deleteObject() { return Promise.reject(this.fail()); } }
+export const storage: StorageService = new UnconfiguredStorage();

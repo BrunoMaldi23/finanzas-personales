@@ -13,6 +13,9 @@
 # testing
 /coverage
 
+# local libSQL development database
+*.db
+
 # next.js
 /.next/
 /out/

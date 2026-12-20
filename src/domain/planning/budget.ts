@@ -1,0 +1,2 @@
+export type BudgetStatus = "normal" | "attention" | "near_limit" | "exceeded";
+export function getBudgetStatus(spent: number, limit: number) { const percentage = limit > 0 ? (spent / limit) * 100 : spent > 0 ? 100 : 0; const status: BudgetStatus = percentage >= 100 ? "exceeded" : percentage >= 90 ? "near_limit" : percentage >= 70 ? "attention" : "normal"; return { spent, limit, remaining: limit - spent, percentage, status }; }
