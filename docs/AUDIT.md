@@ -11,10 +11,11 @@
 - Estado responsive para escritorio y móvil conservado.
 - R2 privado para comprobantes y OCR de Gemini desde el backend.
 - Producción Vercel, Turso, R2 y Gemini configurados.
+- Recuperación de contraseña por Gmail SMTP, con respuesta genérica y enlace seguro.
+- Logout disponible en la barra lateral de escritorio y en el perfil responsive.
 
 ## Pendientes honestos
 
-- Recuperación “Olvidaste tu contraseña”: falta proveedor de correo transaccional y dominio remitente. La interfaz informa esta condición y no simula un envío.
 - Presupuestos: el botón existe, pero falta el formulario de creación/edición conectado a categorías.
 - Metas: el botón existe, pero falta el formulario de creación/aportes conectado a movimientos.
 - Configuración: preferencias de perfil, moneda, seguridad y notificaciones están en cola.
