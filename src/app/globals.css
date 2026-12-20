@@ -270,8 +270,101 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
     padding: 72px 7vw !important;
   }
   main.auth-page.auth-split-page .auth-split-form {
-    width: min(680px, calc(100% - 120px)) !important;
-    max-width: 680px !important;
+    width: min(560px, calc(100% - 128px)) !important;
+    max-width: 560px !important;
+  }
+}
+
+@media (min-width: 900px) {
+  main.auth-page.auth-split-page .auth-brand-panel {
+    padding: 56px clamp(40px, 5vw, 80px) !important;
+  }
+
+  main.auth-page.auth-split-page .auth-brand-panel .brand {
+    gap: 22px;
+  }
+
+  main.auth-page.auth-split-page .auth-brand-panel .brand::after {
+    left: 132px;
+    height: 78px;
+  }
+
+  main.auth-page.auth-split-page .auth-brand-panel .brand-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 24px;
+  }
+
+  main.auth-page.auth-split-page .auth-brand-panel .brand strong {
+    font-size: 44px;
+  }
+
+  main.auth-page.auth-split-page .auth-brand-panel .brand small {
+    margin-top: 6px;
+    font-size: 18px;
+  }
+
+  main.auth-page.auth-split-page .auth-brand-rule {
+    width: 62px;
+    height: 6px;
+    margin-top: 58px;
+  }
+
+  main.auth-page.auth-split-page .auth-panel-copy {
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  main.auth-page.auth-split-page .auth-panel-copy span {
+    font-size: 15px;
+  }
+
+  main.auth-page.auth-split-page .auth-panel-copy h2 {
+    font-size: clamp(30px, 2.55vw, 42px);
+  }
+
+  main.auth-page.auth-split-page .auth-form-intro {
+    gap: 8px;
+    margin-bottom: 30px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-intro h1 {
+    font-size: clamp(38px, 3.2vw, 50px);
+  }
+
+  main.auth-page.auth-split-page .auth-form-intro p {
+    font-size: 18px;
+  }
+
+  main.auth-page.auth-split-page .auth-split-form > label {
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 15px;
+  }
+
+  main.auth-page.auth-split-page .auth-split-form .auth-input-field input,
+  main.auth-page.auth-split-page .auth-split-form .password-field input {
+    height: 58px;
+    font-size: 16px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-options {
+    margin: 0 0 24px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-options .link-button,
+  main.auth-page.auth-split-page .auth-remember {
+    font-size: 14px !important;
+  }
+
+  main.auth-page.auth-split-page .auth-remember input {
+    width: 26px !important;
+    height: 26px !important;
+  }
+
+  main.auth-page.auth-split-page .auth-split-form > .button.full {
+    min-height: 58px;
+    font-size: 17px;
   }
 }
 /* Final auth split overrides: keep legacy app styles isolated */
