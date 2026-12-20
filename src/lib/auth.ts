@@ -1,5 +1,6 @@
 import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
+import { admin } from "better-auth/plugins";
 import { nextCookies } from "better-auth/next-js";
 import { headers } from "next/headers";
 import { db } from "@/db";
@@ -13,9 +14,9 @@ export const auth = betterAuth({
   emailAndPassword: { enabled: true, requireEmailVerification: false },
   emailVerification: { sendVerificationEmail: async () => undefined },
   account: { accountLinking: { enabled: false } },
-  plugins: [nextCookies()],
+  plugins: [admin(), nextCookies()],
 });
-export async function requireUser(): Promise<{ id: string; email: string; name: string }> {
+export async function requireUser(): Promise<{ id: string; email: string; name: string; role?: string | null }> {
   const session = await auth.api.getSession({ headers: await headers() });
   if (!session?.user) throw new AppError("UNAUTHORIZED", "Debes iniciar sesión.", 401);
   return session.user;
