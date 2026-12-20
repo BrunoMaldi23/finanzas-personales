@@ -68,3 +68,186 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
 .admin-user-row strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
 .admin-user-row span:not(.avatar):not(.role-pill) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--caudal-muted); font-size: 11px; }
 .card-summary { padding: 16px; border-bottom: 1px solid var(--caudal-line); }.card-summary:last-child { border-bottom: 0; }.card-summary-top { display: flex; align-items: center; gap: 10px; }.card-summary-top > div { flex: 1; display: grid; gap: 3px; }.card-summary-top strong { font-size: 14px; }.card-summary-top span { color: var(--caudal-muted); font-size: 11px; }.card-chip { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; color: white !important; background: var(--caudal-primary); }.card-limit { white-space: nowrap; }.card-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; }.card-metrics div { display: grid; gap: 3px; }.card-metrics small { color: var(--caudal-muted); font-size: 10px; }.card-metrics strong { font-size: 12px; }.goal-list { display: grid; gap: 10px; }.goal-card { padding: 15px; border: 1px solid var(--caudal-line); border-radius: 12px; background: white; }.goal-top { display: flex; align-items: center; gap: 10px; }.goal-top div { display: grid; gap: 3px; }.goal-top strong { font-size: 14px; }.goal-top span { color: var(--caudal-muted); font-size: 11px; }.goal-icon { width: 34px; height: 34px; display: grid; place-items: center; color: var(--caudal-primary); background: var(--caudal-primary-soft); border-radius: 10px; }.goal-amounts { display: flex; align-items: baseline; gap: 5px; margin-top: 18px; }.goal-amounts strong:first-child { font-family: "Red Hat Display", sans-serif; font-size: 22px; }.goal-amounts span { color: var(--caudal-muted); font-size: 11px; }.goal-amounts strong:last-child { margin-left: auto; color: var(--caudal-primary); font-size: 12px; }.goal-card .button { margin-top: 14px; }.report-row { display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid var(--caudal-line); font-size: 12px; }.report-row span { color: var(--caudal-muted); }
+.auth-input-field { position: relative; display: flex; align-items: center; }
+.auth-input-field > svg, .password-field > svg { position: absolute; left: 13px; z-index: 1; color: var(--caudal-primary); pointer-events: none; }
+.auth-input-field input { padding-left: 41px; }
+.password-field input { padding-left: 41px; }
+.button.full svg { flex: 0 0 auto; }
+@media (min-width: 900px) {
+  .auth-page {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    grid-template-columns: minmax(480px, 1fr) minmax(520px, 620px);
+    gap: clamp(72px, 8vw, 150px);
+    min-height: 100vh;
+    padding: 72px clamp(64px, 9vw, 150px);
+    background:
+      radial-gradient(circle at 82% 12%, rgba(195, 238, 230, .72), transparent 30%),
+      linear-gradient(135deg, #f8fcfb 0%, #eef8f5 100%);
+  }
+  .auth-page::before,
+  .auth-page::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 50%;
+    transform: rotate(8deg);
+  }
+  .auth-page::before {
+    width: 78vw;
+    height: 30vh;
+    left: -10vw;
+    bottom: -18vh;
+    background: #0d725f;
+    box-shadow: 0 -26px 0 rgba(150, 222, 210, .55), 0 -52px 0 rgba(238, 248, 245, .95);
+  }
+  .auth-page::after {
+    width: 52vw;
+    height: 24vh;
+    right: -12vw;
+    top: -18vh;
+    background: rgba(206, 239, 233, .7);
+  }
+  .auth-brand {
+    z-index: 1;
+    min-height: 0;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    justify-content: flex-start;
+  }
+  .auth-brand::before,
+  .auth-brand::after {
+    display: none;
+  }
+  .auth-brand .brand {
+    position: relative;
+    gap: 28px;
+    align-items: center;
+  }
+  .auth-brand .brand::before {
+    content: "";
+    position: absolute;
+    left: 94px;
+    top: 4px;
+    width: 1px;
+    height: 94px;
+    background: rgba(25, 28, 28, .7);
+  }
+  .auth-brand .brand-icon {
+    width: 112px;
+    height: 112px;
+    border-radius: 30px;
+  }
+  .auth-brand .brand strong {
+    font-size: clamp(42px, 4vw, 58px);
+    line-height: 1;
+    letter-spacing: -.05em;
+  }
+  .auth-brand .brand small {
+    margin-top: 7px;
+    font-size: clamp(18px, 1.5vw, 24px);
+    line-height: 1.15;
+  }
+  .auth-showcase-copy {
+    gap: 18px;
+    margin-top: 88px;
+    max-width: 560px;
+  }
+  .auth-showcase-copy > span {
+    font-size: 15px;
+    color: #006b58;
+  }
+  .auth-showcase-copy h2 {
+    font-size: clamp(42px, 4vw, 58px);
+    line-height: 1.02;
+    letter-spacing: -.055em;
+  }
+  .auth-showcase-copy p {
+    max-width: 600px;
+    font-size: 20px;
+    line-height: 1.55;
+  }
+  .auth-showcase-line {
+    width: 98px;
+    height: 7px;
+    margin-top: 10px;
+    background: #0b8a70;
+  }
+  .auth-form {
+    z-index: 1;
+    width: auto;
+    max-width: none;
+    padding: 58px 70px 64px;
+    gap: 22px;
+    border: 1px solid rgba(0, 55, 52, .12);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, .95);
+    box-shadow: 0 24px 70px rgba(0, 55, 52, .15);
+  }
+  .auth-form h1 {
+    display: grid;
+    gap: 2px;
+    font-size: 54px;
+    line-height: 1.02;
+    letter-spacing: -.055em;
+  }
+  .auth-form h1 .auth-welcome {
+    color: #0b8a70;
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: -.02em;
+  }
+  .auth-form h1 strong {
+    font: inherit;
+    font-weight: 700;
+  }
+  .auth-form p {
+    margin-top: 13px;
+    font-size: 18px;
+    line-height: 1.45;
+  }
+  .auth-form label {
+    gap: 10px;
+    font-size: 16px;
+  }
+  .auth-form input {
+    height: 64px;
+    padding-right: 18px;
+    padding-left: 56px;
+    border: 2px solid #d1d7da;
+    border-radius: 12px;
+    font-size: 18px;
+  }
+  .auth-input-field > svg,
+  .password-field > svg {
+    left: 19px;
+    width: 22px;
+    height: 22px;
+    color: #08735f;
+  }
+  .password-field button {
+    right: 9px;
+    width: 42px;
+    height: 42px;
+  }
+  .link-button {
+    justify-self: end;
+    font-size: 16px;
+    font-weight: 600;
+    color: #00765e;
+  }
+  .auth-form .button.full {
+    min-height: 68px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    background: #006553;
+  }
+  .auth-form .button.full:hover {
+    background: #087b66;
+  }
+}
