@@ -16,10 +16,10 @@
 - Formularios de creación de presupuestos y metas, edición de aportes y archivado de presupuestos conectados a la API.
 - Configuración muestra cuenta, seguridad, moneda y privacidad sin datos simulados.
 - Panel admin permite crear, listar, bloquear/desbloquear, eliminar y restablecer contraseña.
+- Escaneo de boleta con Gemini: previsualiza y permite corregir comercio, total, fecha y descripción antes de crear el movimiento; el archivo queda vinculado al movimiento confirmado.
 
 ## Pendientes honestos
 
-- Escanear boleta: está en cola; el OCR base ya existe, pero falta el flujo de confirmación de datos antes de crear el movimiento.
 
 ## Criterios aplicados
 
