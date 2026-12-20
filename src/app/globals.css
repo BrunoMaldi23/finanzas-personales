@@ -251,6 +251,22 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
     background: #087b66;
   }
 }
+@media (min-width: 900px) {
+  .auth-page {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding-right: max(40px, calc((100vw - 1400px) / 2));
+    padding-left: max(40px, calc((100vw - 1400px) / 2));
+  }
+}
+@media (min-width: 1500px) {
+  .auth-page {
+    width: 100%;
+    padding-right: calc((100vw - 1400px) / 2);
+    padding-left: calc((100vw - 1400px) / 2);
+  }
+}
 /* Auth form v2: clean, fixed desktop composition with mobile fallback */
 .auth-form {
   box-sizing: border-box;
