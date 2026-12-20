@@ -1010,7 +1010,57 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
   }
 
   main.auth-page.auth-split-page .auth-split-form {
-    width: min(680px, calc(100% - 120px)) !important;
-    max-width: 680px !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 38px 40px 34px !important;
+  }
+
+  main.auth-page.auth-split-page .auth-form-shell {
+    width: min(500px, calc(100% - 96px)) !important;
+    max-width: 500px !important;
+    border: 1px solid #dce6e3;
+    border-top: 3px solid #00584e;
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(0, 55, 52, .10);
+  }
+
+  main.auth-page.auth-split-page .auth-form-heading h1 {
+    font-size: 25px;
+    line-height: 1.15;
+    letter-spacing: -.035em;
+  }
+
+  main.auth-page.auth-split-page .auth-form-heading p {
+    margin-top: 7px;
+    font-size: 14px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-divider {
+    margin: 24px 0 28px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form > label {
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 13px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form .auth-input-field input,
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form .password-field input {
+    height: 50px;
+    border-radius: 11px;
+    font-size: 15px;
+  }
+
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form > .button.full {
+    min-height: 50px;
+    margin-top: 4px;
+    border-radius: 11px;
+    font-size: 15px;
+  }
+
+  main.auth-page.auth-split-page .auth-security-footer {
+    padding: 13px 40px;
+    font-size: 11px;
   }
 }
