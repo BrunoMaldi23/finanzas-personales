@@ -2,6 +2,7 @@
 /* Session state is intentionally resolved after mount. */
 /* eslint-disable react-hooks/set-state-in-effect */
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { ArrowDownLeft, ArrowUpRight, BarChart3, Bell, CalendarDays, ChevronRight, CircleDollarSign, CreditCard, Eye, EyeOff, KeyRound, Landmark, LayoutDashboard, MoreHorizontal, Plus, ReceiptText, Settings, ShieldCheck, Target, TrendingUp, UserPlus, X, type LucideIcon } from "lucide-react";
 import { api, type Account, type AvailableMoney, type Budget, type Goal, type ReportSummary, type Transaction } from "@/lib/api/client";
 
@@ -15,7 +16,7 @@ const fmt = new Intl.NumberFormat("es-CL", { style: "currency", currency: "CLP",
 const shortDate = new Intl.DateTimeFormat("es-CL", { day: "2-digit", month: "short" });
 const money = (value: number) => fmt.format(value).replace("CLP", "$").trim();
 const navigation: { view: View; label: string; icon: LucideIcon }[] = [{ view: "home", label: "Inicio", icon: LayoutDashboard }, { view: "transactions", label: "Movimientos", icon: ReceiptText }, { view: "accounts", label: "Cuentas", icon: Landmark }, { view: "cards", label: "Tarjetas", icon: CreditCard }, { view: "budgets", label: "Presupuestos", icon: BarChart3 }, { view: "goals", label: "Metas", icon: Target }, { view: "planning", label: "Planificación", icon: CalendarDays }, { view: "reports", label: "Reportes", icon: TrendingUp }, { view: "settings", label: "Configuración", icon: Settings }];
-function Brand() { return <div className="brand"><span className="brand-mark" aria-hidden="true"><span className="brand-wave" /></span><span><strong>Caudal</strong><small>Finanzas personales</small></span></div>; }
+function Brand() { return <div className="brand"><Image className="brand-icon" src="/icon.png" alt="" width={28} height={28} priority /><Image className="brand-wordmark" src="/caudal-wordmark.png" alt="Finanzas personales" width={145} height={28} priority /></div>; }
 function Header({ title, subtitle, action }: { title: string; subtitle: string; action?: React.ReactNode }) { return <header className="page-header"><div><h1>{title}</h1><p>{subtitle}</p></div>{action}</header>; }
 function Empty({ title, detail, action }: { title: string; detail: string; action?: () => void }) { return <div className="empty-state"><div className="empty-icon"><CircleDollarSign size={20} /></div><strong>{title}</strong><span>{detail}</span>{action && <button className="button button-secondary" onClick={action}>Crear ahora</button>}</div>; }
 function Money({ value, income = false }: { value: number; income?: boolean }) { return <span className={`money ${income ? "positive" : ""}`}>{income ? "+" : ""}{money(value)}</span>; }

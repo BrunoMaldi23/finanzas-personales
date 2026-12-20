@@ -43,6 +43,10 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
   .settings-card > div { display: grid; gap: 4px; padding: 16px; background: white; }
   .settings-card strong { font-size: 13px; }.settings-card span, .settings-card small { color: var(--caudal-muted); font-size: 12px; }
   .admin-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }.admin-actions .danger { color: var(--caudal-error); }
+  .brand-icon { width: 28px; height: 28px; flex: 0 0 auto; border-radius: 8px; object-fit: cover; }
+  .brand-wordmark { width: 145px; height: 28px; display: block; object-fit: cover; object-position: center; }
+  .auth-page { place-content: center; justify-items: center; padding: 32px 16px; background: radial-gradient(circle at 50% 20%, #ffffff 0, var(--caudal-bg) 58%); }
+  .auth-brand { width: 100%; max-width: 400px; margin: 0 auto 36px; }
 .admin-card h2 { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 15px; }
 .admin-card label { display: grid; gap: 6px; color: var(--caudal-muted); font-size: 12px; font-weight: 600; }
 .admin-card input, .admin-card select { width: 100%; height: 40px; padding: 0 10px; border: 1px solid var(--caudal-line); border-radius: 8px; background: white; }
