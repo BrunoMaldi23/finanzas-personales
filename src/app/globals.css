@@ -259,6 +259,34 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
   }
 }
 
+/* Administración: centro de control con más jerarquía y menos apariencia de formulario genérico. */
+.admin-page { position: relative; }
+.admin-page::before { content: ""; position: absolute; top: -32px; right: -10%; width: 46%; height: 180px; pointer-events: none; background: radial-gradient(circle at 50% 50%, rgba(21, 148, 131, .10), transparent 68%); }
+.admin-page .page-header { position: relative; padding: 8px 0 24px; border-bottom: 1px solid rgba(15, 79, 73, .10); }
+.admin-page .page-header h1 { letter-spacing: -.035em; }
+.admin-page .page-header p { max-width: 46ch; }
+.admin-page .admin-grid { position: relative; gap: 18px; margin-top: 22px; }
+.admin-page .admin-card { padding: 22px; border: 1px solid rgba(15, 79, 73, .12); border-radius: 18px; box-shadow: 0 14px 34px rgba(7, 58, 53, .055); }
+.admin-page .admin-card:first-child { background: linear-gradient(145deg, #ffffff 0%, #f4fbf9 100%); border-top: 3px solid var(--caudal-primary); }
+.admin-page .admin-card:nth-child(2) { background: #ffffff; }
+.admin-page .admin-card .section-header { padding-bottom: 14px; border-bottom: 1px solid rgba(15, 79, 73, .10); }
+.admin-page .admin-card h2 { font-size: 16px; letter-spacing: -.015em; }
+.admin-page .admin-card label { color: #41605d; }
+.admin-page .admin-card input, .admin-page .admin-card select { height: 44px; border-radius: 10px; border-color: #d7e4e1; transition: border-color .18s ease, box-shadow .18s ease; }
+.admin-page .admin-card input:focus, .admin-page .admin-card select:focus { border-color: #168d7a; box-shadow: 0 0 0 3px rgba(22, 141, 122, .13); outline: none; }
+.admin-page .admin-card .button { min-height: 44px; border-radius: 10px; }
+.admin-page > section:last-child { position: relative; margin-top: 30px; }
+.admin-page > section:last-child > .section-header { align-items: end; margin-bottom: 12px; }
+.admin-page > section:last-child > .section-header h2 { font-size: 21px; letter-spacing: -.025em; }
+.admin-page .section-count { min-width: 28px; height: 28px; display: grid; place-items: center; border-radius: 999px; background: #e9f5f2; color: #0f665b; font-weight: 700; }
+.admin-page .admin-user-list { border: 1px solid rgba(15, 79, 73, .12); border-radius: 16px; box-shadow: 0 12px 30px rgba(7, 58, 53, .045); }
+.admin-page .admin-user-row { min-height: 70px; padding: 14px 18px; border-bottom-color: #edf3f1; transition: background .18s ease; }
+.admin-page .admin-user-row:hover { background: #f7fbfa; }
+.admin-page .admin-user-row .avatar { background: #dff1ed; color: #0d7568; font-weight: 700; }
+.admin-page .admin-actions { display: flex; align-items: center; gap: 12px; }
+.admin-page .admin-actions .danger { color: #b42318; }
+@media (max-width: 760px) { .admin-page .admin-card { padding: 17px; border-radius: 14px; } .admin-page .admin-user-row { align-items: flex-start; flex-wrap: wrap; } .admin-page .admin-user-row > div:nth-of-type(1) { flex-basis: calc(100% - 50px); } .admin-page .admin-actions { width: 100%; padding-left: 42px; } }
+
 /* Mi Balance desktop direction: calm, compact and content-led. */
 @media (min-width: 900px) {
   main.auth-page.auth-split-page {
