@@ -75,6 +75,7 @@ function AuthScreen({ setSession }: { setSession: (session: Session) => void }) 
     return <main className="auth-page auth-split-page">
       <section className="auth-brand-panel" aria-label="Mi Balance">
         <div className="auth-brand-content">
+          <Brand />
           <span className="auth-kicker">Espacio financiero personal</span>
           <h2>Tu dinero, más claro.</h2>
           <p className="auth-brand-description">Tu panorama financiero, en un solo lugar. Controla cuentas, tarjetas y presupuesto mensual con una lectura simple y directa.</p>
