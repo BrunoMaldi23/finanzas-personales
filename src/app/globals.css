@@ -251,3 +251,29 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
     background: #087b66;
   }
 }
+@media (min-width: 1500px) {
+  .auth-page {
+    width: 1400px;
+    height: 100vh;
+    min-height: 760px;
+    margin: 0 auto;
+    padding: 0;
+    grid-template-columns: 600px 720px;
+    gap: 80px;
+    justify-content: center;
+    align-content: center;
+  }
+  .auth-brand {
+    width: 600px;
+  }
+  .auth-form {
+    width: 720px;
+  }
+}
+@media (min-width: 900px) {
+  .auth-page {
+    height: 100vh;
+    overflow: hidden;
+    background-attachment: fixed;
+  }
+}
