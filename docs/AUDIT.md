@@ -13,12 +13,12 @@
 - Producción Vercel, Turso, R2 y Gemini configurados.
 - Recuperación de contraseña por Gmail SMTP, con respuesta genérica y enlace seguro.
 - Logout disponible en la barra lateral de escritorio y en el perfil responsive.
+- Formularios de creación de presupuestos y metas, edición de aportes y archivado de presupuestos conectados a la API.
+- Configuración muestra cuenta, seguridad, moneda y privacidad sin datos simulados.
+- Panel admin permite crear, listar, bloquear/desbloquear, eliminar y restablecer contraseña.
 
 ## Pendientes honestos
 
-- Presupuestos: el botón existe, pero falta el formulario de creación/edición conectado a categorías.
-- Metas: el botón existe, pero falta el formulario de creación/aportes conectado a movimientos.
-- Configuración: preferencias de perfil, moneda, seguridad y notificaciones están en cola.
 - Escanear boleta: está en cola; el OCR base ya existe, pero falta el flujo de confirmación de datos antes de crear el movimiento.
 
 ## Criterios aplicados
