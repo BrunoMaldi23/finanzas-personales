@@ -251,6 +251,29 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
     background: #087b66;
   }
 }
+/* Highest-priority split auth sizing */
+@media (min-width: 900px) {
+  main.auth-page.auth-split-page {
+    width: 100vw !important;
+    max-width: none !important;
+    height: 100vh !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    grid-template-columns: 46vw 54vw !important;
+    gap: 0 !important;
+    overflow: hidden !important;
+  }
+  main.auth-page.auth-split-page .auth-brand-panel {
+    width: auto !important;
+    min-height: 100vh !important;
+    padding: 72px 7vw !important;
+  }
+  main.auth-page.auth-split-page .auth-split-form {
+    width: min(680px, calc(100% - 120px)) !important;
+    max-width: 680px !important;
+  }
+}
 /* Final auth split overrides: keep legacy app styles isolated */
 .auth-split-page {
   box-sizing: border-box;
