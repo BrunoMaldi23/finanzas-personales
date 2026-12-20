@@ -152,6 +152,8 @@ function TransactionForm({ accounts, type, saved }: { accounts: Account[]; type:
   const [busy, setBusy] = useState(false);
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
+    if (!accounts.length) { setError("Crea una cuenta primero desde Cuentas para registrar movimientos."); return; }
+    if (type === "transfer" && (!form.toAccountId || form.toAccountId === form.accountId)) { setError("Selecciona dos cuentas diferentes para transferir."); return; }
     setBusy(true);
     setError("");
     try {

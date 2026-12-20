@@ -307,6 +307,61 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
 @keyframes admin-modal-in { from { opacity: 0; transform: translateY(8px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @media (max-width: 760px) { .admin-page .admin-card { padding: 17px; border-radius: 14px; } .admin-page .admin-user-row { align-items: flex-start; flex-wrap: wrap; } .admin-page .admin-user-row > div:nth-of-type(1) { flex-basis: calc(100% - 50px); } .admin-page .admin-actions { width: 100%; padding-left: 42px; } }
 @media (max-width: 640px) { .admin-page-list .page-header { align-items: flex-start; flex-direction: column; } .admin-header-actions { width: 100%; justify-content: space-between; } .admin-header-actions .button { flex: 1; justify-content: center; } .admin-modal { padding: 20px; border-radius: 15px; } .admin-page-list .admin-user-row { gap: 9px; } .admin-page-list .admin-actions { padding-left: 0; flex-wrap: wrap; } }
+@media (max-width: 767px) {
+  .mobile-topbar { height: 76px; padding: 0 26px; }
+  .mobile-topbar .brand { gap: 11px; }
+  .mobile-topbar .brand-icon { width: 40px; height: 40px; border-radius: 12px; }
+  .mobile-topbar .brand strong { font-size: 19px; line-height: 20px; }
+  .mobile-topbar .brand small { font-size: 12px; line-height: 15px; }
+  .mobile-topbar > span { font-size: 14px; }
+  .main-content { padding: 28px 30px 126px; }
+  .page-header { align-items: flex-start; margin-bottom: 22px; gap: 14px; }
+  .page-header h1 { font-size: 32px; line-height: 36px; }
+  .page-header p { margin-top: 7px; font-size: 16px; line-height: 22px; }
+  .page-header > .button { flex: 0 0 auto; min-height: 42px; padding-inline: 13px; }
+  .available-card, .total-card, .planning-hero { padding: 26px 28px; border-radius: 20px; }
+  .total-card strong, .planning-hero strong { font-size: 40px; line-height: 44px; }
+  .total-card span, .total-card small, .planning-hero span, .planning-hero small { font-size: 14px; }
+  .account-list, .large-list { border-radius: 16px; padding-inline: 22px; }
+  .account-row { gap: 15px; padding: 19px 0; }
+  .account-icon { width: 42px; height: 42px; border-radius: 12px; }
+  .account-row strong { font-size: 15px; }
+  .account-row span { font-size: 13px; }
+  .account-row .money { font-size: 14px; }
+  .mobile-bottom-nav { height: 92px; padding: 10px 14px max(10px, env(safe-area-inset-bottom)); }
+  .mobile-bottom-nav button { min-height: 64px; gap: 5px; font-size: 12px; }
+  .mobile-bottom-nav button svg { width: 24px; height: 24px; }
+  .mobile-bottom-nav .create-button { width: 58px; height: 58px; min-height: 58px; margin-bottom: 13px; }
+  .mobile-bottom-nav .create-button svg { width: 29px; height: 29px; }
+  .inline-form { padding: 18px; border-radius: 16px; }
+  .inline-form input, .inline-form select { height: 46px; }
+  .empty-state { padding: 40px 22px; border-radius: 16px; }
+}
+@media (max-width: 899px) {
+  main.auth-page.auth-split-page { display: grid; grid-template-columns: 1fr; width: 100%; min-width: 0; min-height: 100svh; height: auto; overflow-x: hidden; overflow-y: auto; background: #f5f8f7; }
+  main.auth-page.auth-split-page .auth-brand-panel { width: 100%; min-height: auto; padding: 30px 24px 34px; justify-content: flex-start; background: #004b45; color: #fff; }
+  main.auth-page.auth-split-page .auth-brand-content { width: 100%; margin: 0; }
+  main.auth-page.auth-split-page .auth-brand-content > .brand { gap: 12px; align-items: center; }
+  main.auth-page.auth-split-page .auth-brand-content > .brand::after { display: none; }
+  main.auth-page.auth-split-page .auth-brand-content > .brand .brand-icon { width: 48px; height: 48px; border-radius: 13px; }
+  main.auth-page.auth-split-page .auth-brand-content > .brand strong { color: #fff; font-size: 27px; line-height: 29px; }
+  main.auth-page.auth-split-page .auth-brand-content > .brand small { color: rgba(255,255,255,.78); font-size: 13px; }
+  main.auth-page.auth-split-page .auth-kicker { margin-top: 22px; color: #004b45; background: #e9f5f2; font-size: 10px; }
+  main.auth-page.auth-split-page .auth-brand-description { max-width: 390px; margin-top: 18px; color: rgba(255,255,255,.78); font-size: 14px; line-height: 1.55; }
+  main.auth-page.auth-split-page .auth-benefits { gap: 12px; margin-top: 22px; padding-top: 18px; border-top-color: rgba(255,255,255,.18); }
+  main.auth-page.auth-split-page .auth-benefits strong { color: #fff; font-size: 12px; }
+  main.auth-page.auth-split-page .auth-benefits small { color: rgba(255,255,255,.68); font-size: 11px; }
+  main.auth-page.auth-split-page .auth-form-shell { width: calc(100% - 32px) !important; max-width: 520px !important; margin: 20px auto 32px; align-self: start; border-radius: 16px; }
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form { padding: 26px 20px 24px !important; }
+  main.auth-page.auth-split-page .auth-form-heading h1 { font-size: 24px; line-height: 29px; }
+  main.auth-page.auth-split-page .auth-form-heading p { font-size: 13px; }
+  main.auth-page.auth-split-page .auth-form-divider { margin: 18px 0 22px; }
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form > label { margin-bottom: 15px; font-size: 12px; }
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form .auth-input-field input,
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form .password-field input { height: 48px; font-size: 14px; }
+  main.auth-page.auth-split-page .auth-form-shell .auth-split-form > .button.full { min-height: 48px; font-size: 14px; }
+  main.auth-page.auth-split-page .auth-security-footer { padding: 12px 20px; font-size: 10px; }
+}
 
 /* Mi Balance desktop direction: calm, compact and content-led. */
 @media (min-width: 900px) {
