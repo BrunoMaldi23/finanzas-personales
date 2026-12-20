@@ -74,31 +74,36 @@ function AuthScreen({ setSession }: { setSession: (session: Session) => void }) 
   if (mode === "sign-in") {
     return <main className="auth-page auth-split-page">
       <section className="auth-brand-panel" aria-label="Mi Balance">
-        <Brand />
-        <div className="auth-brand-rule" />
-        <div className="auth-panel-copy">
-          <span>Tu dinero, más claro</span>
-          <h2>Tu panorama financiero,<br />en un solo lugar.</h2>
+        <div className="auth-brand-content">
+          <span className="auth-kicker">Espacio financiero personal</span>
+          <h2>Tu dinero, más claro.</h2>
+          <p className="auth-brand-description">Tu panorama financiero, en un solo lugar. Controla cuentas, tarjetas y presupuesto mensual con una lectura simple y directa.</p>
+          <div className="auth-benefits" aria-label="Beneficios de Mi Balance">
+            <div><span className="auth-benefit-icon"><CircleDollarSign size={17} /></span><p><strong>Disponible real al instante</strong><small>Liquidez neta actualizada sin cálculos manuales.</small></p></div>
+            <div><span className="auth-benefit-icon"><CreditCard size={17} /></span><p><strong>Tarjetas y vencimientos claros</strong><small>Cupo utilizado, facturación y próximos pagos.</small></p></div>
+            <div><span className="auth-benefit-icon"><Target size={17} /></span><p><strong>Presupuestos y metas ordenadas</strong><small>Seguimiento mensual limpio y sin ruido visual.</small></p></div>
+          </div>
         </div>
       </section>
-      <form className="auth-form auth-split-form" onSubmit={submit}>
-        <div className="auth-form-intro">
-          <h1>Bienvenido</h1>
-          <p>Ingresa a tu cuenta de Mi Balance.</p>
-        </div>
-        {error && <div className="form-error">{error}</div>}
-        <label>Correo electrónico
-          <div className="auth-input-field"><Mail size={20} aria-hidden="true" /><input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="tu@correo.cl" /></div>
-        </label>
-        <label>Contraseña
-          <div className="password-field"><LockKeyhole size={20} aria-hidden="true" /><input type={showPassword ? "text" : "password"} required minLength={8} value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Tu contraseña" /><button type="button" aria-label={showPassword ? "Ocultar contraseña" : "Mostrar contraseña"} onClick={() => setShowPassword(!showPassword)}>{showPassword ? <EyeOff size={19} /> : <Eye size={19} />}</button></div>
-        </label>
-        <div className="auth-form-options">
-          <label className="auth-remember"><input type="checkbox" checked={rememberMe} onChange={(e) => setRememberMe(e.target.checked)} /><span>Mantener sesión iniciada</span></label>
-          <button type="button" className="link-button" onClick={() => { setMode("forgot"); setError(""); setMessage(""); }}>¿Olvidaste tu contraseña?</button>
-        </div>
-        <button className="button button-primary full">Ingresar</button>
-      </form>
+      <div className="auth-form-shell">
+        <form className="auth-form auth-split-form" onSubmit={submit}>
+          <div className="auth-form-heading">
+            <div><h1>Bienvenido de nuevo</h1><p>Ingresa a tu espacio financiero</p></div>
+            <Image className="auth-form-logo" src="/icon.png" alt="Mi Balance" width={36} height={36} priority />
+          </div>
+          <div className="auth-form-divider" />
+          {error && <div className="form-error">{error}</div>}
+          <label>Correo electrónico
+            <div className="auth-input-field"><Mail size={17} aria-hidden="true" /><input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="tu@correo.cl" /></div>
+          </label>
+          <label className="auth-password-label"><span>Contraseña <button type="button" className="auth-forgot-inline" onClick={() => { setMode("forgot"); setError(""); setMessage(""); }}>¿Olvidaste tu contraseña?</button></span>
+            <div className="password-field"><LockKeyhole size={17} aria-hidden="true" /><input type={showPassword ? "text" : "password"} required minLength={8} value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Tu contraseña" /><button type="button" aria-label={showPassword ? "Ocultar contraseña" : "Mostrar contraseña"} onClick={() => setShowPassword(!showPassword)}>{showPassword ? <EyeOff size={17} /> : <Eye size={17} />}</button></div>
+          </label>
+          <label className="auth-remember"><input type="checkbox" checked={rememberMe} onChange={(e) => setRememberMe(e.target.checked)} /><span>Mantener sesión iniciada en este equipo</span></label>
+          <button className="button button-primary full">Ingresar <LogIn size={17} /></button>
+        </form>
+        <footer className="auth-security-footer"><span><ShieldCheck size={14} /> Acceso seguro · Datos protegidos</span><span>2FA activo</span></footer>
+      </div>
     </main>;
   }
 
