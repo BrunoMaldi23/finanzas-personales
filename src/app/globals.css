@@ -39,6 +39,13 @@ section { margin-bottom: 27px; }.section-header { display: flex; align-items: ce
   .inline-form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-bottom: 16px; padding: 14px; background: var(--caudal-surface); border: 1px solid var(--caudal-line); border-radius: 12px; }
   .inline-form label { display: grid; gap: 5px; min-width: 150px; color: var(--caudal-muted); font-size: 11px; font-weight: 600; }
   .inline-form input, .inline-form select { height: 38px; padding: 0 10px; border: 1px solid var(--caudal-line); border-radius: 8px; background: white; color: var(--caudal-ink); }
+  .inline-form { display: grid; gap: 14px; box-shadow: 0 12px 28px rgba(5, 54, 50, .06); }
+  .inline-form .section-header { margin: 0; display: flex; align-items: center; justify-content: space-between; }
+  .inline-form .section-header h2 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 16px; }
+  .inline-form .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .inline-form .button { width: fit-content; min-width: 150px; }
+  .form-note { padding: 12px 14px; border-radius: 10px; background: #f3f8f7; color: var(--caudal-muted); font-size: 13px; }
+  @media (max-width: 640px) { .inline-form .form-grid { grid-template-columns: 1fr; } .inline-form .button { width: 100%; } }
   .settings-card { display: grid; gap: 1px; overflow: hidden; max-width: 620px; background: var(--caudal-line); border: 1px solid var(--caudal-line); border-radius: 12px; }
   .settings-card > div { display: grid; gap: 4px; padding: 16px; background: white; }
   .settings-card strong { font-size: 13px; }.settings-card span, .settings-card small { color: var(--caudal-muted); font-size: 12px; }
